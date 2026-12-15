@@ -13,4 +13,8 @@ Comandos disponíveis:
 - `npm test` compila e testa o endpoint.
 - `npm audit --omit=dev` audita as dependências de produção.
 
-As pastas de cadastro, configurações e integrações estão reservadas para as próximas etapas.
+## Estabelecimentos
+
+As configurações fictícias ficam em `src/config/estabelecimentos.ts` no servidor. Os endereços de exemplo são `http://localhost:3000/e/loja-aurora` e `http://localhost:3000/e/loja-horizonte`. O exemplo `loja-inativa` retorna HTTP 404, assim como slugs desconhecidos. A página provisória apresenta o nome do estabelecimento.
+
+Os identificadores de planilha e links de grupo são valores fictícios. Credenciais reais devem ser mantidas em variáveis de ambiente ou em um gerenciador de segredos no servidor, fora do repositório.
